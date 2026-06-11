@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>深淵.com | Abyss</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;700&family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+
+    <div class="glass-container">
+        
+        <header class="elegant-header">
+            <h1>深淵<span>.com</span></h1>
+            <p class="subtitle">静寂の底で、真実と向き合う</p>
+        </header>
+
+        <div class="glass-panel audio-panel">
+            <div class="audio-info">
+                <span class="status-dot"></span>
+                <p id="track-name">深淵の調べ - 午前四時</p>
+            </div>
+            <audio id="abyss-audio" src="午前四時の深淵.mp3" loop></audio>
+            <button id="music-toggle" class="btn-elegant">音楽を奏でる</button>
+        </div>
+
+        <div class="content-grid">
+            <section class="glass-panel">
+                <h2>深淵ガチャ</h2>
+                <p class="desc">1日1回、底に沈む真実をすくい上げる。</p>
+                
+                <div id="jackpot-display" class="hidden fade-in">
+                    <div class="aurora-text">SUPER ULTRA ABYSS CHANCE</div>
+                    <div class="slot-number">7 7 7</div>
+                </div>
+
+                <div id="gacha-result" class="hidden fade-in">
+                    <div id="rarity-badge"></div>
+                    <div id="result-text"></div>
+                    <button id="gacha-share" class="btn-text">Xで静かに共有する</button>
+                </div>
+
+                <button id="gacha-btn" class="btn-primary">真実を覗く</button>
+            </section>
+
+            <section class="glass-panel">
+                <h2>深淵じゃんけん</h2>
+                <p class="desc">運命の選択。勝てば光、負ければ沈黙。</p>
+                
+                <div class="janken-display">
+                    <div id="opponent-hand" class="hand-elegant">？</div>
+                    <div id="janken-status">選択を待っています</div>
+                </div>
+                <div class="janken-controls">
+                    <button onclick="playJanken('rock')" class="btn-elegant">グー</button>
+                    <button onclick="playJanken('scissors')" class="btn-elegant">チョキ</button>
+                    <button onclick="playJanken('paper')" class="btn-elegant">パー</button>
+                </div>
+            </section>
+        </div>
+
+        <section class="glass-panel support-panel">
+            <h2>深淵への供物（支援）</h2>
+            <p class="desc">この静寂を維持するため、あなたの支援を歓迎します。</p>
+            
+            <div class="crypto-box">
+                <p class="crypto-label">Bitcoin Wallet</p>
+                <div class="wallet-address-box">
+                    <code id="btc-address">bc1qxy2kgdygjrsqtzq2n0yrf2493p83kkfjhx0wlh</code>
+                    <button onclick="copyWallet()" class="btn-icon">コピー</button>
+                </div>
+            </div>
+
+            <div class="fiat-support">
+                <a href="https://youtube.com/@soimandayo?si=cnSDrEB6MauKGjrE" target="_blank" class="btn-elegant block">深淵のyoutube</a>
+                 
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
